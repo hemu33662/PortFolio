@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Ansible Automation Service | Project </title>
+  <meta
+    content="REST-based automation service to dynamically execute Ansible playbooks within containerized environments."
+    name="description">
+  <meta content="Java, Spring Boot, Docker, Ansible, Automation, REST API, Microservices" name="keywords">
+
+  <!-- Favicons -->
+  <link href="img/favicon.png" rel="icon">
+  <link href="img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+  <!-- Vendor CSS Files -->
+  <link href="icons/aos/aos.css" rel="stylesheet">
+  <link href="icons/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="icons/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="icons/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="icons/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="icons/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/portfolio.css" rel="stylesheet">
+
+  <style>
+    .terminal-window {
+      background: #1e1e2e;
+      border-radius: 12px;
+      border: 1px solid var(--card-border);
+      overflow: hidden;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+      margin-top: 2rem;
+      position: relative;
+    }
+
+    .terminal-header {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .terminal-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+
+    .dot-red {
+      background: #ff5f57;
+    }
+
+    .dot-yellow {
+      background: #febc2e;
+    }
+
+    .dot-green {
+      background: #28c840;
+    }
+
+    .terminal-title {
+      margin-left: auto;
+      color: var(--text-muted);
+      font-size: 0.75rem;
+      font-family: monospace;
+    }
+
+    .terminal-body {
+      padding: 25px;
+      font-family: 'Fira Code', 'Consolas', monospace;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: #cdd6f4;
+    }
+
+    .ansi-blue {
+      color: #89b4fa;
+    }
+
+    .ansi-green {
+      color: #a6e3a1;
+    }
+
+    .ansi-yellow {
+      color: #f9e2af;
+    }
+
+    .ansi-red {
+      color: #f38ba8;
+    }
+
+    .ansi-comment {
+      color: #6c7086;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ======= Mobile nav toggle button ======= -->
+  <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
+
+  <!-- ======= Header ======= -->
+  <header id="header">
+    <div class="d-flex flex-column">
+
+      <div class="profile">
+        <img src="img/profile-image.jpeg" alt="" class="img-fluid rounded-3">
+        <h1 class="text-light"><a href="index.html">Nasaram Hemanth</a></h1>
+        <div class="social-links mt-3 text-center">
+          <a href="https://www.linkedin.com/in/nasaram-hemanth-07b668236/" class="linkedin"><i
+              class="bx bxl-linkedin"></i></a>
+          <a href="https://github.com/hemu33662" class="github"><i class="bx bxl-github"></i></a>
+          <a href="mailto:hemanth.nitm@gmail.com" class="gmail"><i class="bx bxl-gmail"></i></a>
+        </div>
+      </div>
+
+      <nav id="navbar" class="nav-menu navbar">
+        <ul>
+          <li><a href="index.html" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a>
+          </li>
+          <li><a href="#hero" class="nav-link scrollto"><i class="bx bx-bolt-circle"></i> <span>Overview</span></a></li>
+          <li><a href="#features" class="nav-link scrollto"><i class="bx bx-list-check"></i>
+              <span>Features</span></a></li>
+          <li><a href="#tech" class="nav-link scrollto"><i class="bx bx-code-alt"></i> <span>Tech Stack</span></a></li>
+        </ul>
+      </nav><!-- .nav-menu -->
+    </div>
+  </header><!-- End Header -->
+
+  <main id="main">
+
+    <div class="container project-container">
+
+      <!-- Custom Top Bar -->
+      <div class="top-bar" style="gap: 1rem;" data-aos="fade-down">
+        <a href="index.html" class="nav-btn"
+          style="background: transparent; border-color: var(--text-muted); color: var(--text-muted);">Home</a>
+        <a href="https://github.com/hemu33662" target="_blank" class="nav-btn">GitHub Profile</a>
+      </div>
+
+      <!-- Hero -->
+      <section class="hero-section">
+        <h1 data-aos="fade-up">Ansible Automation <br><span>Dynamic Playbook Orchestrator</span></h1>
+        <p data-aos="fade-up" data-aos-delay="100">A REST-based platform designed to dynamically execute Ansible
+          playbooks within isolated containerized environments, ensuring secure and scalable infrastructure automation.
+        </p>
+
+        <div class="stats-grid">
+          <div class="glass-card stat-item" data-aos="zoom-in" data-aos-delay="200">
+            <h3><span data-purecounter-start="0" data-purecounter-end="100" data-purecounter-duration="1"
+                class="purecounter">0</span>%</h3>
+            <p>Automated</p>
+          </div>
+          <div class="glass-card stat-item" data-aos="zoom-in" data-aos-delay="300">
+            <h3><span data-purecounter-start="0" data-purecounter-end="20" data-purecounter-duration="1"
+                class="purecounter">0</span>+</h3>
+            <p>Concurrent Tasks</p>
+          </div>
+          <div class="glass-card stat-item" data-aos="zoom-in" data-aos-delay="400">
+            <h3><span data-purecounter-start="0" data-purecounter-end="5" data-purecounter-duration="1"
+                class="purecounter">0</span>ms</h3>
+            <p>API Latency</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Overview -->
+      <section class="architecture-section">
+        <div class="section-header" data-aos="fade-up">
+          <h2>Project Overview</h2>
+          <p style="color: var(--text-muted);">Bridging the gap between RESTful services and Infrastructure as Code.</p>
+        </div>
+
+        <div class="row" style="margin-top: 3rem;">
+          <div class="col-lg-6" data-aos="fade-right">
+            <h3 style="color: var(--primary); margin-bottom: 1.5rem;">The Mission</h3>
+            <p style="color: var(--text-muted); line-height: 1.8;">
+              Modern DevOps requires seamless integration between application logic and infrastructure management.
+              <strong>Ansible Automation Service</strong> provides a standardized API to trigger, monitor, and manage
+              complex Ansible workflows without requiring direct shell access.
+              <br><br>
+              By leveraging containerization, each playbook execution is isolated, ensuring security and preventing
+              resource contention across multiple automation tasks.
+            </p>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="glass-card">
+              <ul style="list-style: none; padding: 0;">
+                <li style="margin-bottom: 1rem;"><i class="bi bi-check2-circle"
+                    style="color: var(--accent); margin-right: 10px;"></i> RESTful Playbook Execution</li>
+                <li style="margin-bottom: 1rem;"><i class="bi bi-check2-circle"
+                    style="color: var(--accent); margin-right: 10px;"></i> Dynamic Inventory Management</li>
+                <li style="margin-bottom: 1rem;"><i class="bi bi-check2-circle"
+                    style="color: var(--accent); margin-right: 10px;"></i> Secure Context Initialization</li>
+                <li style="margin-bottom: 1rem;"><i class="bi bi-check2-circle"
+                    style="color: var(--accent); margin-right: 10px;"></i> Real-time Execution Feedback</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Code Interaction -->
+      <section id="features" class="project-details-section" style="margin-top: 6rem;">
+        <div class="section-header" data-aos="fade-up">
+          <h2>How it Works</h2>
+          <p style="color: var(--text-muted);">Triggering infrastructure changes via simple API calls.</p>
+        </div>
+
+        <div class="row align-items-center mb-5" data-aos="fade-up">
+          <div class="col-lg-12">
+            <div class="terminal-window">
+              <div class="terminal-header">
+                <div class="terminal-dot dot-red"></div>
+                <div class="terminal-dot dot-yellow"></div>
+                <div class="terminal-dot dot-green"></div>
+                <div class="terminal-title">ansible-runner.log</div>
+              </div>
+              <div class="terminal-body">
+                <div class="ansi-comment"># Starting playbook execution...</div>
+                <div><span class="ansi-blue">TASK</span> [Gathering Facts] ****************************************
+                </div>
+                <div><span class="ansi-green">ok: [host-01]</span></div>
+                <div><span class="ansi-blue">TASK</span> [Deploying Spring Boot App] *****************************</div>
+                <div><span class="ansi-yellow">changed: [host-01]</span></div>
+                <div><span class="ansi-blue">PLAY RECAP</span> ***************************************************</div>
+                <div><span class="ansi-green">host-01</span> : <span class="ansi-green">ok=2</span> <span
+                    class="ansi-yellow">changed=1</span> unreachable=0 failed=0</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="architecture-step">
+              <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;"><i
+                  class="bi bi-cloud-upload"></i></div>
+              <h5>API-Driven</h5>
+              <p style="font-size: 0.9rem; color: var(--text-muted);">Upload playbooks and inventory files directly via
+                POST endpoints with validated schemas.</p>
+            </div>
+          </div>
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="architecture-step">
+              <div style="font-size: 2.5rem; color: var(--secondary); margin-bottom: 1rem;"><i
+                  class="bi bi-box-seam"></i></div>
+              <h5>Containerized Runtime</h5>
+              <p style="font-size: 0.9rem; color: var(--text-muted);">Executes Ansible within disposable Docker
+                containers to ensure environment consistency.</p>
+            </div>
+          </div>
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="architecture-step">
+              <div style="font-size: 2.5rem; color: var(--accent); margin-bottom: 1rem;"><i
+                  class="bi bi-hdd-network"></i>
+              </div>
+              <h5>Persistent Storage</h5>
+              <p style="font-size: 0.9rem; color: var(--text-muted);">Maintains a secure history of executed playbooks
+                and their results for auditing.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tech Stack -->
+      <section id="tech" class="project-details-section" style="margin-bottom: 6rem; margin-top: 6rem;"
+        data-aos="fade-up">
+        <div class="section-header">
+          <h2>Technical Foundation</h2>
+          <p style="color: var(--text-muted);">Powering automation with a robust backend architecture.</p>
+        </div>
+
+        <div class="glass-card" style="display: flex; flex-wrap: wrap; gap: 3rem;">
+          <div style="flex: 2; min-width: 300px;">
+            <h3 style="color: var(--primary); margin-bottom: 1.5rem; font-size: 1.5rem;">Core Implementation</h3>
+            <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 2rem;">
+              The system uses <strong>Spring Boot</strong> to manage the API lifecycle and <strong>Docker Java
+                API</strong> to orchestrate execution environments.
+              By dynamically generating temporary inventory files and mounting them into containers, it achieves high
+              security and resource cleanup.
+            </p>
+
+            <ul style="list-style: none; padding: 0;">
+              <li style="margin-bottom: 1.5rem;">
+                <strong style="color: var(--text-main); display: block; margin-bottom: 0.25rem;">Dynamic File
+                  Generation</strong>
+                <span style="color: var(--text-muted);">Automatically creates temporary runtime environments for each
+                  execution to prevent cross-task interference.</span>
+              </li>
+              <li style="margin-bottom: 1.5rem;">
+                <strong style="color: var(--text-main); display: block; margin-bottom: 0.25rem;">Concurrency
+                  Management</strong>
+                <span style="color: var(--text-muted);">Thread-safe execution pools allow multiple automation tasks to
+                  run in parallel without performance degradation.</span>
+              </li>
+              <li style="margin-bottom: 1.5rem;">
+                <strong style="color: var(--text-main); display: block; margin-bottom: 0.25rem;">Secure
+                  Persistence</strong>
+                <span style="color: var(--text-muted);">Encrypted storage of playbook metadata and execution logs for
+                  enterprise-level traceability.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div style="flex: 1; min-width: 250px;">
+            <div
+              style="background: rgba(255,255,255,0.03); padding: 2rem; border-radius: 16px; border: 1px solid var(--card-border);">
+              <h3
+                style="color: var(--text-main); margin-bottom: 1.5rem; border-bottom: 1px solid var(--card-border); padding-bottom: 0.5rem;">
+                Project Info</h3>
+              <ul style="list-style: none; padding: 0; color: var(--text-muted); line-height: 2;">
+                <li><strong style="color: var(--text-main);">Category:</strong> DevOps / Automation</li>
+                <li><strong style="color: var(--text-main);">Environment:</strong> Docker / K8s</li>
+                <li><strong style="color: var(--text-main);">Status:</strong> Production Ready</li>
+              </ul>
+            </div>
+            <div
+              style="margin-top: 2rem; background: rgba(255,255,255,0.03); padding: 2rem; border-radius: 16px; border: 1px solid var(--card-border);">
+              <h3 style="color: var(--text-main); margin-bottom: 1rem;">Tech Stack</h3>
+              <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                <span class="skill-tag">Spring Boot</span>
+                <span class="skill-tag">Docker</span>
+                <span class="skill-tag">Ansible</span>
+                <span class="skill-tag">Rest API</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- ======= Footer ======= -->
+  <footer id="footer">
+    <div class="container">
+      <div class="credits">
+        Designed by Hemanth
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="icons/purecounter/purecounter_vanilla.js"></script>
+  <script src="icons/aos/aos.js"></script>
+  <script src="icons/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="icons/glightbox/js/glightbox.min.js"></script>
+  <script src="icons/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="icons/swiper/swiper-bundle.min.js"></script>
+  <script src="icons/typed.js/typed.umd.js"></script>
+  <script src="icons/waypoints/noframework.waypoints.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="jss/main.js"></script>
+  <!-- Reuse existing BG -->
+  <script src="jss/main-bg.js"></script>
+
+</body>
+
+</html>
